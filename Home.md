@@ -6,6 +6,8 @@ Once we have working software/firmware I will start work on a non devkitc board.
 
 ### Fixes and changes required for the v0.1 DEVKITC boards
 
+Note: To cut tracks, use a sharp scalpel. Set the blade on the track to cut and press the blade into the track. Move the blade half a millimeter away from the first cut and make another. While pressing the blade push it towards the first cut slightly to lift up the copper track. Remove loose copper and you should have a visible disconnect in the track. Check it is no longer electrically connected with a multimeter. 
+
 * U4 (ESP-DEVKITC) Silkscreen is the wrong way round. There is no square 'pin1' but there is a silkscreen circle around the 3.3v pin. Also the DEVKITC USB port should be at the top of the board (contrary to what the PCB silkscreen shows). Ideally the ESP32 antenna should be at the top of the board and this has been fixed in v0.2.
 
 * U4 (ESP-DEVKITc) **PIN37** (GPIO23) is connected to GND - needs rerouting to RENC_SW (Rotary encoder switch). Cut ground connections around pad (both sides) and add link wire to pin 3 (middle pin) on the rotary encode socket.
