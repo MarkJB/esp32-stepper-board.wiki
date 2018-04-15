@@ -8,12 +8,12 @@ Fixes and changes required for the v0.1 DEVKITC boards
 
 U4 (ESP-DEVKITC) Silkscreen is the wrong way round. There is no square 'pin1' but there is a silkscreen circle around the 3.3v pin. Also the DEVKITC USB port should be at the top of the board (contrary to what the PCB silkscreen shows). Ideally the ESP32 antenna should be at the top of the board and this has been fixed in v0.2.
 
-U4 (ESP-DEVKITc) GPIO25 (PIN37)
+U4 (ESP-DEVKITc) PIN37 (GPIO23) is connected to GND, should be routed to RENC_SW (Rotary encoder switch)
 
-U4 (ESP-DEVKITc) GPIO? (PIN35)(TX)
+U4 (ESP-DEVKITc) PIN35 (GPIO1/TX) is connected to RENC_SW (Rotary encoder switch)
 
-U4 (ESP-DEVKITc) GPIO? (PIN34)(RX)
+U4 (ESP-DEVKITc) PIN34 (GPIO3/RX) - Not connected - doesn't need re-routing
 
-U4 (ESP-DEVKITc) GPIO21 (PIN33)
+U4 (ESP-DEVKITc) PIN33 (GPIO21) is connected to RX - needs rerouting to C/Z_DIR
 
-U4 (ESP-DEVKITc) GND (PIN32)
+U4 (ESP-DEVKITc) PIN32 (GND) is connected to C/Z_DIR - needs rerouting to GND (or NC)
