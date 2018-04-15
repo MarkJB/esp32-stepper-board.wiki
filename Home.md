@@ -14,12 +14,18 @@ Note: To cut tracks, use a sharp scalpel. Set the blade on the track to cut and 
 
 Before:
 
+**Top of board**
 ![Top of board](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_TOP.jpg)
+
+**Bottom of board**
 ![Bottom of board](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_BTM.jpg)
 
 After:
 
+**Top of board**
 ![Top of board cut](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_TOP_CUT.jpg)
+
+**Bottom of board**
 ![Bottom of board cut](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_BTM_CUT.jpg)
 Link wire details to follow.
 
