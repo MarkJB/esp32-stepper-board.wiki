@@ -25,7 +25,7 @@ After:
 
 * U4 (ESP-DEVKITc) **PIN34** (GPIO3/RX) - Not connected - doesn't need re-routing
 
-* U4 (ESP-DEVKITc) **PIN33** (GPIO21) is not connected - needs a link soldering to C/Z_DIR
+* U4 (ESP-DEVKITc) **PIN33** (GPIO21) is not connected - needs a link soldering to C/Z_DIR.
 Link wire details to follow.
 
 * U4 (ESP-DEVKITc) **PIN32** (GND) is connected to C/Z_DIR - cut track and leave floating.
