@@ -9,6 +9,9 @@ Once we have working software/firmware I will start work on a non devkitc board.
 * U4 (ESP-DEVKITC) Silkscreen is the wrong way round. There is no square 'pin1' but there is a silkscreen circle around the 3.3v pin. Also the DEVKITC USB port should be at the top of the board (contrary to what the PCB silkscreen shows). Ideally the ESP32 antenna should be at the top of the board and this has been fixed in v0.2.
 
 * U4 (ESP-DEVKITc) **PIN37** (GPIO23) is connected to GND - needs rerouting to RENC_SW (Rotary encoder switch). Cut ground connections around pad (both sides) and add jumper wire to pin 3 (middle pin) on the rotary encode socket.
+Before:
+![Top of board](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_TOP.jpg)
+![Bottom of board](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_BTM.jpg)
 
 * U4 (ESP-DEVKITc) **PIN35** (GPIO1/TX) is connected to RENC_SW (Rotary encoder switch) - cut track and leave floating.
 
