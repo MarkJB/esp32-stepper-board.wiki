@@ -28,7 +28,7 @@ After:
 **Bottom of board**
 ![Bottom of board cut](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_BTM_CUT.jpg)
 
-![Bottom of board link wire](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO1-RENCSW_LINK.jpg)
+![Bottom of board link wire](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO1-RENC_SW_LINK.jpg)
 
 * U4 (ESP-DEVKITc) **PIN35** (GPIO1/TX) is connected to RENC_SW (Rotary encoder switch) - cut track and leave floating.
 
