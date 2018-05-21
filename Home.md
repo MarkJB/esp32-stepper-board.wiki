@@ -27,7 +27,8 @@ After:
 
 **Bottom of board**
 ![Bottom of board cut](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO23_BTM_CUT.jpg)
-Link wire details to follow.
+
+![Bottom of board link wire](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/GPIO1-RENCSW_LINK.jpg)
 
 * U4 (ESP-DEVKITc) **PIN35** (GPIO1/TX) is connected to RENC_SW (Rotary encoder switch) - cut track and leave floating.
 
@@ -53,3 +54,5 @@ Before:
 After:
 
 ![C/Z_DIR track cut (leave floating)](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/CZ_DIR_CUT.jpg)
+** Power track mod (incorrect track width used, add link wire to increase current carrying capacity)
+![Bottom of board power track additional link wire](https://raw.githubusercontent.com/wiki/MarkJB/esp32-stepper-board/images/PWR_MOD.jpg)
